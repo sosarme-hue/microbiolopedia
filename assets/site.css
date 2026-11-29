@@ -632,3 +632,7 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 @media(max-width:900px){.worlds{grid-template-columns:1fr 1fr}.hub-grid,.two{grid-template-columns:1fr}}
 @media(max-width:520px){.world{padding:12px;gap:10px}.wbadge{flex-basis:34px;width:34px;height:34px}.sources .source{grid-template-columns:1fr;gap:2px}.sources .source time{text-align:left}.hub{padding:18px}}
 @media print{.featured{background:#fff;color:#000}.hub{background:#fff}.hub details p,.hub summary,.hub .hub-title a{color:#000}}
+
+/* Logotipo destacado en la cabecera */
+.brand{gap:12px;font-size:23px}.brand .sym{width:48px;height:48px;border:0;flex:0 0 48px}.brand .sym img{width:48px!important;height:48px!important}
+@media (max-width:600px){.brand{gap:9px;font-size:20px}.brand .sym{width:38px;height:38px;flex-basis:38px}.brand .sym img{width:38px!important;height:38px!important}}
